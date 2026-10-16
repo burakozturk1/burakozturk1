@@ -14,12 +14,11 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Graduated from **Manisa Celal Bayar University** with a B.Sc. in Computer Engineering.
-- 💼 Currently working as a **Computer Engineer & Full Stack Architect** at MotiveX Intelligence Inc. & ENM Technology.
-- 🚀 Specialized in integrating **Machine Learning models** into production-ready web platforms.
-- 💡 Experienced in developing secure, scalable systems like **Digital Attendance automation** and **AI Chatbots (RAG)**.
-- 🎯 Looking for opportunities to leverage my deep skills in **React, Flutter, and Backend Architecture**.
-
+- 🎓 **B.Sc. in Computer Engineering** from Manisa Celal Bayar University.
+- 🎓 Currently pursuing an **M.Sc. in Computer Engineering** at Bursa Technical University (BTÜ).
+- 💡 Experienced in building secure, scalable applications, including **digital attendance automation systems** and **AI-powered chatbots using RAG**.
+- 🛠️ Interested in **Full-Stack Development, React, Flutter, Backend Architecture, and AI/LLM applications**.
+- 🚀 Passionate about designing and developing impactful software solutions, from frontend experiences to backend infrastructure.
 ---
 
 ### 🛠️ Tech Stack & Tools
